@@ -1,0 +1,534 @@
+*{
+   
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --black: #1c221a;
+  --gray-light: #d3e6c7;
+}
+
+body {
+    background-color:#404E3B;
+}
+
+.header_logo {
+    /* padding-top:1cm; */
+    text-decoration: none;
+    font-family: "Sofia", sans-serif;
+    font-size: 30px;
+    font-weight: 300;
+    color: #293e2e ;
+}
+
+.header_logo:hover {
+    /* text-decoration: underline; */
+    text-shadow:2px 2px 5px #293e2e;
+}
+
+.header {
+    background-color: #9eb391;
+    /* background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXtEGbwcLjpQqQrEvgOtvGlnmeIVXtQbo84kgoaUmhIg&s=10');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; */
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: first baseline;
+    flex-direction: row;
+    padding: 15px 30px;
+    width: 100%;
+    gap: 50px;
+    height: 150px;
+    box-shadow: 2px 2px 7px black;
+}
+
+.header_nav ul{
+
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.header_nav ul li:hover{
+    text-shadow: 2px 2px 5px #293e2e;
+}
+
+.header_nav a {
+    text-decoration: none;
+    color: rgb(56, 55, 55);
+}
+
+.searchBtn {
+    display:flex;
+    align-items: center;
+    gap:60px;
+    width: 150px;
+    height:35px;
+    background-color: rgb(0 0 0 / 40%);
+    border-radius: 4px;
+    border-color:#000000 ;
+    border-width: 1.5px;
+    color: whitesmoke;
+    padding: 4px;
+}
+
+.searchBtn:hover {
+    background-color: rgb(0 0 0 / 30%);
+}
+
+.ph {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:10px;
+    gap:20px;
+}
+
+.author {
+    padding:20px;
+}
+
+.ph img {
+    border-radius: 2px;
+    box-shadow:2px 2px 7px #1c221a;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main {
+    flex: 1;
+}
+
+.author_heading{
+    color: #E6E6E6;
+    text-align: center;
+    padding:7px;
+}
+
+.author_body{
+    color: #d3e6c7;
+    text-align: center;
+    font-size: 18px;
+}
+
+.articles {
+
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.articles_heading {
+    color: #d6d7d6;
+    font-size: 25px;
+    padding:10px;
+}
+
+.footer {
+    text-align: center;
+    background-color: #9eb391;
+    width: 100%;
+    padding: 2rem;
+    color:#0f1611
+
+}
+
+.article_ul {
+    list-style: none;
+}
+
+.article_ul li a{
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: grey;
+    padding: 10px;
+}
+
+#title {
+    color:#BAC8B1;
+}
+
+#title:hover {
+    color:#283025;
+}
+
+.pagination {
+    color: grey;
+    text-decoration: none;
+    padding:10px;
+}
+
+.pagination:hover {
+    text-decoration: underline;
+}
+
+.enter {
+    display: flex;
+    flex-direction: row;
+    color:#000000;
+    font-weight: 700;
+    padding:20px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.enter button {
+    padding: 15px;
+    background-color: rgb(255, 255, 255);
+    color: #323c2e;
+    font-weight: 600;
+    font-size: 20px;
+    border-radius: 5px;
+    border-color: rgb(255, 255, 255);
+    border-width: 0.01px;
+    box-shadow: 2px 2px 7px black;
+
+}
+
+.enter button:hover {
+    background-color: grey;
+}
+
+/* .enter a {
+
+} */
+
+/* SeachBar */
+.searchBar {
+  visibility: hidden;
+  transform: translateY(-100px);
+  background-color: #404E3B;
+  padding: 4px 0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 10;
+
+}
+
+
+.searchBar.open {
+  transform: translateY(0);
+  transition: transform 0.1s;
+}
+
+.search_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.searchBar input {
+  margin: 0;
+  border: 0;
+}
+
+#searchClose {
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: var(--gray-light);
+  padding: 15px;
+  cursor: pointer;
+}
+
+#searchInput {
+    background-color: rgba(20, 18, 18, 0.277);
+    height: 40px;
+    width: 200px;
+    border-radius: 4px;
+    border-color: #010201;
+    color: white;
+    padding: 2px;
+}
+
+/* Dashboard Admin */
+.admin-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-posts {
+  padding: 0;
+  margin: 0;
+}
+
+.admin-post-controls form {
+  display: inline-block;
+}
+
+.admin-post-controls .btn  {
+  display: inline-block;
+  background-color: var(--black);
+  color: var(--gray-light);
+  border: 0;
+  text-decoration: none;
+  font-size: .8rem;
+  padding: 4px 8px;
+  line-height: 2;
+}
+
+.admin-posts li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.auth-container {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login,
+.register {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #0000002a;
+  padding: 20px;
+  border-radius: 6px;
+  color: #E6E6E6;
+  min-width: 250px;
+  width: 60%;
+  justify-content: center;
+  
+}
+
+.login input,
+.register input {
+  padding: 8px;
+  border-radius: 4px;
+  border: none;
+}
+
+.login input[type="submit"],
+.register input[type="submit"] {
+  align-self: flex-start;
+  cursor: pointer;
+}
+
+#Username {
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+
+#Password {
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+
+.btn {
+    background-color: black;
+    color:white;
+    padding:10px;
+    border-width: 1px;
+    border-radius: 5px;
+}
+
+.input {
+    background-color: #00000065;
+    width: 50%;
+}
+
+.admin h2 {
+
+    padding: 10px;
+    color: #e9f2e4;
+}
+
+.admin a {
+    text-decoration: none;
+    padding-bottom: 8px;
+    color: black;
+}
+
+.admin a:hover {
+    text-decoration: underline;
+    
+}
+
+.edit {
+    background-color: black;
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+    border-radius: 4px;
+    border-color: black;
+}
+
+.admin-posts li a {
+    text-decoration: none;
+    color: rgb(248, 248, 229);
+}
+
+.delete {
+    background-color: rgb(214, 219, 208);
+    color: rgb(33, 47, 37);
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    border-color: rgb(38, 36, 36);
+    border-width: 0.1px;
+    box-shadow: 2px 2px 7px black;
+    font-weight: 500;
+}
+
+.delete:hover {
+    background-color: #404E3B;
+}
+
+.admin-post-controls {
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.admin-title {
+    color: rgb(245, 245, 229);
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+
+.title, .content {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap:10px;
+}
+
+.title label, .content label {
+    color: white;
+}
+
+.title input {
+    background-color: #00000090;
+    padding: 10px;
+    border-width: 1px;
+    border-radius: 5px;
+    color: rgb(208, 206, 206);
+}
+
+.content textarea {
+    background-color: #00000090;
+    padding: 10px;
+    border-width: 1px;
+    border-radius: 5px;
+    color: rgb(208, 206, 206);
+}
+
+#add {
+    display: flex;
+    margin-bottom: 30px;
+    /* margin-top: 5px;
+    margin-left: 30px; */
+    align-items: center;
+    justify-content: center;
+    /* text-align: center; */
+
+}
+
+#lgt {
+    border-color: #000000;
+    border-radius: 4px;
+    border-width: 2px;
+    font-weight: 600;
+    font-size: large;
+}
+
+.about h1{
+    color: #e6f4dd;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-bottom: 20px;
+}
+.about h2 {
+    color: #c1d1b7;
+    padding-left: 30px;
+    padding-bottom: 20px;
+}
+
+.about ul{
+    padding-left: 40px;
+    color: beige;
+}
+
+.contact h1{
+    color: #e6f4dd;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-bottom: 20px;
+}
+
+.contact p {
+    color: #c1d1b7;
+    padding-left: 30px;
+    padding-bottom: 20px;
+}
+
+.contact ul{
+    padding-left: 40px;
+    color: beige;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact ul li {
+    list-style: none;
+}
+
+.contact ul li a{
+    color: beige;
+}
+
+.posts {
+    display: flex;
+    flex-direction: column;
+}
+
+.posts h2 {
+    color: beige;
+    padding-top: 30px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+}
+
+.posts article {
+    color: rgb(220, 245, 227);
+    padding-top: 10px;
+    padding-left: 30px;
+}
+
+
+
+
+
+
+
